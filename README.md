@@ -42,3 +42,7 @@ The app promotes that account to admin on startup. Sign in again and open **Acco
 ## Routes
 
 `GET /api/products`, `GET /api/products/{id}`, `POST /api/register`, `POST /api/login`, `GET /api/me`, `GET /api/cart`, `POST /api/cart/add`, `POST /api/cart/set`, `DELETE /api/cart/{product_id}`, `GET /api/wishlist`, `POST /api/wishlist`, `DELETE /api/wishlist/{product_id}`, `POST /api/checkout`, `GET /api/orders`, and admin-only `GET/POST /api/admin/products`, `POST/DELETE /api/admin/products/{id}`.
+
+## Store pages
+
+The storefront includes standalone **Our story**, **FAQs**, **Shipping & returns**, and **Contact** pages, linked from the top navigation and footer. Product details include longer descriptions. The contact form saves messages in the local database, and admins can read them from **Account → Manage products & inventory → Contact inbox**. It does not send email. The shipping page explains that this is a demo and does not dispatch real orders. The starter catalog includes 30 sample items across 13 categories; admins can add more.
